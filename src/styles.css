@@ -91,10 +91,10 @@ a {
    ========================================================================== */
 .yt-fallback-wrap {
   position: fixed;
-  width: 1px;
-  height: 1px;
+  width: 200px;
+  height: 200px;
   overflow: hidden;
-  opacity: 0;
+  opacity: 0.01;
   pointer-events: none;
   bottom: 0;
   left: 0;
