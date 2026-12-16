@@ -105,7 +105,7 @@ export default function App() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <p className="footer-monogram">
-            অমিত কুমার পাল <span>♥</span> সায়ন্তী দাস
+            অমিত কুমার পাল <span>♥</span> সায়ন্তি দাস
           </p>
           <p className="footer-sub">{t.footerTagline}</p>
           <p className="footer-credit">Developed By Ankan Pal</p>

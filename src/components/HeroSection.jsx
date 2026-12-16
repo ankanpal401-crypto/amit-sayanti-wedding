@@ -89,7 +89,7 @@ export default function HeroSection({ t }) {
             </div>
             <img
               src="./assets/images/couple-portrait.jpg"
-              alt="অমিত কুমার পাল ও সায়ন্তী দাস"
+              alt="অমিত কুমার পাল ও সায়ন্তি দাস"
               className="hero-couple-img"
             />
             <div className="arch-caption">

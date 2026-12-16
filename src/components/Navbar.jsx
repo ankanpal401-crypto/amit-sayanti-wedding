@@ -14,7 +14,7 @@ export default function Navbar({ t }) {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <a href="#hero" className="brand-monogram" aria-label="অমিত ও সায়ন্তী">
+        <a href="#hero" className="brand-monogram" aria-label="অমিত ও সায়ন্তি">
           <span className="monogram-ring">
             অ <small>♥</small> সা
           </span>
